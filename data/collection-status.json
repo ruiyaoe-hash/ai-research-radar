@@ -1,53 +1,51 @@
 {
-  "last_run_at": "2026-12-23T06:11:00Z",
+  "last_run_at": "2026-12-23T08:04:16Z",
   "sources": {
     "arc-prize": {
-      "added": 39,
-      "checked_at": "2026-12-23T06:10:54Z",
+      "added": 0,
+      "checked_at": "2026-12-23T08:04:16Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-23T06:10:54Z",
+      "last_success_at": "2026-12-23T08:04:16Z",
       "state": "ok"
     },
     "epoch-ai": {
-      "added": 50,
-      "checked_at": "2026-12-23T06:10:52Z",
+      "added": 0,
+      "checked_at": "2026-12-23T08:04:16Z",
       "etag": "\"e91f5e00b0aadb0895db5b47f0c5a43e\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T06:10:52Z",
-      "state": "ok"
+      "last_success_at": "2026-12-23T08:04:16Z",
+      "state": "unchanged"
     },
     "nathan-lambert": {
-      "added": 20,
-      "checked_at": "2026-12-23T06:10:01Z",
-      "etag": "W/\"87970-5L24w4ok+f+jV1ro6kgqBlUEfLE\"",
+      "added": 0,
+      "checked_at": "2026-12-23T08:04:15Z",
+      "etag": "W/\"87970-GkXiJNVYgNYQwRmwN8nLxO2QNw0\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T06:10:01Z",
+      "last_success_at": "2026-12-23T08:04:15Z",
       "state": "ok"
     },
     "sebastian-raschka": {
-      "added": 181,
-      "checked_at": "2026-12-23T06:10:07Z",
+      "added": 0,
+      "checked_at": "2026-12-23T08:04:16Z",
       "etag": null,
       "last_modified": "Tue, 22 Dec 2026 17:01:03 GMT",
-      "last_success_at": "2026-12-23T06:10:07Z",
-      "state": "ok"
+      "last_success_at": "2026-12-23T08:04:16Z",
+      "state": "unchanged"
     },
     "simon-willison": {
-      "added": 15,
-      "checked_at": "2026-12-23T06:09:57Z",
+      "added": 0,
+      "checked_at": "2026-12-23T08:04:15Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-23T06:09:57Z",
-      "state": "ok"
+      "last_success_at": "2026-12-23T08:04:15Z",
+      "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "added": 20,
-      "checked_at": "2026-12-23T06:10:12Z",
-      "etag": "W/\"1f464d-/DDpfZyEdcGpoU/Z9vbp0ARQUAs\"",
-      "last_modified": null,
+      "checked_at": "2026-12-23T08:04:16Z",
+      "error": "HTTPError",
       "last_success_at": "2026-12-23T06:10:12Z",
-      "state": "ok"
+      "state": "error"
     }
   }
 }
