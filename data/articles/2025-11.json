@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2025/reading-books.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/reading-books.html",
+    "id": "1d229fd4517471c3127f828c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-11-12T00:08:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I recommend reading a chapter away from the computer, then typing and running the code on a second pass before trying the exercises.",
+    "thread_id": null,
+    "title": "Recommendations for Getting the Most Out of a Technical Book",
+    "url": "https://sebastianraschka.com/blog/2025/reading-books.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/beyond-standard-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/beyond-standard-llms.html",
+    "id": "a964c5b930527365292786c6",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-11-04T00:08:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "After I shared my Big LLM Architecture Comparison a few months ago, which focused on the main transformer-based LLMs, I received a lot of questions with...",
+    "thread_id": null,
+    "title": "Beyond Standard LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/beyond-standard-llms"
+  },
+  {
+    "author": "Greg Kamradt",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/arc-prize-verified-program",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/arc-prize-verified-program",
+    "id": "d252ccee129c725858b72665",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-11-04T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "ARC-AGI benchmark test results you can trust.",
+    "thread_id": null,
+    "title": "Announcing ARC Prize Verified",
+    "url": "https://arcprize.org/blog/arc-prize-verified-program"
+  }
+]

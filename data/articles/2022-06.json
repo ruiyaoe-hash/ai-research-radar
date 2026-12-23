@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/datapipes.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/datapipes.html",
+    "id": "367304484498420c64c06772",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-06-12T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I compare PyTorch Dataset, DataLoader, and DataPipes for loading images and CSV files, including how much code and time each approach takes.",
+    "thread_id": null,
+    "title": "Taking Datasets, DataLoaders, and PyTorch’s New DataPipes for a Spin",
+    "url": "https://sebastianraschka.com/blog/2022/datapipes.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/lightning-app-srgan-2.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/lightning-app-srgan-2.html",
+    "id": "79103db060a79bd1f8f0d700",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-06-30T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Deploys a Super Resolution GAN (SRGAN) app to the cloud with Lightning.ai — covers containerization, model serving, and production deployment steps.",
+    "thread_id": null,
+    "title": "Sharing Deep Learning Research Models with Lightning Part 2: Leveraging the Cloud",
+    "url": "https://sebastianraschka.com/blog/2022/lightning-app-srgan-2.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/lightning-app-srgan-1.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/lightning-app-srgan-1.html",
+    "id": "ad3a5ad89f882c890faa3b0b",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-06-17T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Build a Super Resolution GAN app with Lightning.ai: interactive UI, model serving, and a modern workflow for sharing deep learning research.",
+    "thread_id": null,
+    "title": "Sharing Deep Learning Research Models with Lightning Part 1: Building A Super Resolution App",
+    "url": "https://sebastianraschka.com/blog/2022/lightning-app-srgan-1.html"
+  }
+]

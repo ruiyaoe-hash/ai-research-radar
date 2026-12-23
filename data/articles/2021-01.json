@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2021/project-management.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2021/project-management.html",
+    "id": "068763a7f951c9d16edbdd27",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2021-01-03T20:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I share how I organize research and writing projects, from setting up folders and planning the week to syncing files and archiving finished work.",
+    "thread_id": null,
+    "title": "How I Keep My Projects Organized",
+    "url": "https://sebastianraschka.com/blog/2021/project-management.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2021/pytorch-deeplearning-review.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2021/pytorch-deeplearning-review.html",
+    "id": "a29239228270b2b9dd056ebd",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2021-01-21T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "My review of Deep Learning with PyTorch focuses on how the book teaches computer vision through a project on detecting lung nodules in CT scans.",
+    "thread_id": null,
+    "title": "Book Review: Deep Learning With PyTorch",
+    "url": "https://sebastianraschka.com/blog/2021/pytorch-deeplearning-review.html"
+  }
+]

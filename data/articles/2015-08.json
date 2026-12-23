@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2015/why-python.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2015/why-python.html",
+    "id": "3abee22db6c14097413a30c2",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2015-08-24T10:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Why did I choose Python for machine learning? I share the tools I use and my experience with R, MATLAB, Julia, and Perl.",
+    "thread_id": null,
+    "title": "Python, Machine Learning, and Language Wars",
+    "url": "https://sebastianraschka.com/blog/2015/why-python.html"
+  }
+]

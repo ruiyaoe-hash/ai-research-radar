@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/keeping-up-with-ai.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/keeping-up-with-ai.html",
+    "id": "6df13b2172e821a792051604",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-03-23T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I use Google Scholar alerts and newsletters to find machine learning papers. Here’s how I pick a handful to read each week.",
+    "thread_id": null,
+    "title": "Keeping Up With AI Research And News",
+    "url": "https://sebastianraschka.com/blog/2023/keeping-up-with-ai.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/llm-grad-accumulation.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/llm-grad-accumulation.html",
+    "id": "b6316b393d5ca545658cccde",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-03-28T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Finetune BLOOM on one GPU with gradient accumulation in PyTorch. See how eight microbatches contribute to one optimizer step.",
+    "thread_id": null,
+    "title": "Finetuning Large Language Models On A Single GPU Using Gradient Accumulation",
+    "url": "https://sebastianraschka.com/blog/2023/llm-grad-accumulation.html"
+  }
+]

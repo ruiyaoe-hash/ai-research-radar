@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2020/interpretable-ml-1.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2020/interpretable-ml-1.html",
+    "id": "7b1787eea1f404b6af5f6339",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2020-08-26T18:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Review of Christoph Molnar's Interpretable Machine Learning, plus practical notes on GAMs, LIME, and SHAP for explaining black-box model predictions.",
+    "thread_id": null,
+    "title": "Interpretable Machine Learning",
+    "url": "https://sebastianraschka.com/blog/2020/interpretable-ml-1.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2020/intro-to-dl-ch01.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2020/intro-to-dl-ch01.html",
+    "id": "fd6af2c91e6c566dbcdcedd0",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2020-08-05T21:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "The first chapter (draft) of the Introduction to Deep Learning book, which is a book based on my lecture notes and slides.",
+    "thread_id": null,
+    "title": "Chapter 1: Introduction to Machine Learning and Deep Learning",
+    "url": "https://sebastianraschka.com/blog/2020/intro-to-dl-ch01.html"
+  }
+]

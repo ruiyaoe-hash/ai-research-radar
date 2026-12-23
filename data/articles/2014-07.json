@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_about_feature_scaling.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_about_feature_scaling.html",
+    "id": "5375ef3718139d73e23da047",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-07-11T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We compare standardization and min-max scaling in scikit-learn, then use the Wine dataset to see how standardizing features affects PCA.",
+    "thread_id": null,
+    "title": "About Feature Scaling and Normalization",
+    "url": "https://sebastianraschka.com/Articles/2014_about_feature_scaling.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_dixon_test.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_dixon_test.html",
+    "id": "d3aaf84afad44677ac15048d",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-07-19T01:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I implement Dixon’s Q test in Python and discuss why I’m cautious about removing a suspected outlier from a small sample.",
+    "thread_id": null,
+    "title": "Dixon's Q test for outlier identification",
+    "url": "https://sebastianraschka.com/Articles/2014_dixon_test.html"
+  }
+]

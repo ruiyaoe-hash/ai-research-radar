@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/ml-pytorch-book.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/ml-pytorch-book.html",
+    "id": "49184c82586ded3da6779ff5",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-02-25T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "For the 2022 release of our machine learning book, we switched from TensorFlow to PyTorch and added chapters on transformers and graph neural networks.",
+    "thread_id": null,
+    "title": "Machine Learning with PyTorch and Scikit-Learn",
+    "url": "https://sebastianraschka.com/blog/2022/ml-pytorch-book.html"
+  }
+]

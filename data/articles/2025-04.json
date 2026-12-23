@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/the-state-of-reinforcement-learning-for-llm-reasoning.html",
+    "id": "012a819f268d9128b9170444",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-04-19T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "A lot has happened this month, especially with the releases of new flagship models like GPT-4.5 and Llama 4. But you might have noticed that reactions to...",
+    "thread_id": null,
+    "title": "The State of Reinforcement Learning for LLM Reasoning",
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training"
+  },
+  {
+    "author": "Greg Kamradt",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/analyzing-o3-with-arc-agi",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/analyzing-o3-with-arc-agi",
+    "id": "5cff4a3a5b5c2eb82e242bbb",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-04-22T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "Analyzing OpenAI's latest reasoning models with ARC-AGI",
+    "thread_id": null,
+    "title": "Analyzing o3 and o4-mini with ARC-AGI",
+    "url": "https://arcprize.org/blog/analyzing-o3-with-arc-agi"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2026/categories-of-inference-time-scaling.html",
+    "id": "905f197becc6c2ca0ee0eccd",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-01-24T08:15:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Inference scaling has become one of the most effective ways to improve answer quality and accuracy in deployed LLMs. The idea is straightforward. If we are...",
+    "thread_id": null,
+    "title": "Categories of Inference-Time Scaling for Improved LLM Reasoning",
+    "url": "https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling"
+  }
+]

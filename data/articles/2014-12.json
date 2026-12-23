@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2014/musicmood.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2014/musicmood.html",
+    "id": "8ca600cfc20f603325dd63b0",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-12-05T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Music mood classification project: predicting a song's emotional valence from lyrics with NLP, feature engineering, and scikit-learn in Python.",
+    "thread_id": null,
+    "title": "MusicMood",
+    "url": "https://sebastianraschka.com/blog/2014/musicmood.html"
+  }
+]

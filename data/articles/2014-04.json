@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_pca_step_by_step.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_pca_step_by_step.html",
+    "id": "0cbc37327f8eed85d2270a09",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-04-13T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Implementing Principal Component Analysis from scratch in Python: scatter matrices, eigenvectors, variance explained, and comparison with scikit-learn PCA.",
+    "thread_id": null,
+    "title": "Implementing a Principal Component Analysis (PCA)",
+    "url": "https://sebastianraschka.com/Articles/2014_pca_step_by_step.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_deep_python.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_deep_python.html",
+    "id": "b7fab7169f0ca3e27a289c8c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-04-21T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Why does += behave differently from + for Python lists? We look at object identity, in-place updates, and the difference between shallow and deep copies.",
+    "thread_id": null,
+    "title": "Diving deep into Python",
+    "url": "https://sebastianraschka.com/Articles/2014_deep_python.html"
+  }
+]

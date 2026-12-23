@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_ipython_internal_links.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_ipython_internal_links.html",
+    "id": "b7bbfe4b9aec3b65ded9985f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-05-20T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "A few HTML anchors let us link a table of contents to specific sections in an IPython Notebook or Markdown document on GitHub.",
+    "thread_id": null,
+    "title": "Creating a table of contents with internal links in IPython Notebooks and Markdown documents",
+    "url": "https://sebastianraschka.com/Articles/2014_ipython_internal_links.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_markdown_syntax_color.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_markdown_syntax_color.html",
+    "id": "e4d855b460c0ce16a1490357",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-05-28T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "5-step tutorial to add code syntax highlighting to Markdown blog posts using Python-Markdown, Pygments, and custom CSS stylesheets.",
+    "thread_id": null,
+    "title": "5 simple steps for converting Markdown documents into HTML and adding Python syntax highlighting",
+    "url": "https://sebastianraschka.com/Articles/2014_markdown_syntax_color.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_python_scope_and_namespaces.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_python_scope_and_namespaces.html",
+    "id": "fbb7c08b34ba495ddf8a00c3",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-05-12T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "A short tutorial about Python's namespaces and the scope resolution for variable names using the LEGB-rule with little quiz-like exercises.",
+    "thread_id": null,
+    "title": "A Beginner's Guide to Python's Namespaces, Scope Resolution, and the LEGB Rule",
+    "url": "https://sebastianraschka.com/Articles/2014_python_scope_and_namespaces.html"
+  }
+]

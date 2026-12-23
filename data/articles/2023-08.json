@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/neurips2023-starter-guide.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/neurips2023-starter-guide.html",
+    "id": "eb4978641356d4e48c88bebf",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-08-10T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We use the Lit-GPT starter kit for the NeurIPS 2023 LLM Efficiency Challenge to finetune a model with LoRA, evaluate it, and prepare a submission.",
+    "thread_id": null,
+    "title": "The NeurIPS 2023 LLM Efficiency Challenge Starter Guide",
+    "url": "https://sebastianraschka.com/blog/2023/neurips2023-starter-guide.html"
+  }
+]

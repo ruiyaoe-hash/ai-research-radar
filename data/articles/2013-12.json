@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2013_python_unittest.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2013_python_unittest.html",
+    "id": "5562c17cbc6a0e057b338322",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2013-12-14T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We use pytest to check two Python functions that find multiples of three and see what happens when the input is zero or a negative number.",
+    "thread_id": null,
+    "title": "Unit testing in Python",
+    "url": "https://sebastianraschka.com/Articles/2013_python_unittest.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/heatmaps_in_r.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/heatmaps_in_r.html",
+    "id": "f640bcff1af13f1af9987f71",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2013-12-08T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We turn a data table into a heat map in R with heatmap.2, choose color breaks and palettes, and save the result as a PNG file.",
+    "thread_id": null,
+    "title": "A short tutorial for decent heat maps in R",
+    "url": "https://sebastianraschka.com/Articles/heatmaps_in_r.html"
+  }
+]

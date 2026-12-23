@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Greg Kamradt",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/arc-agi-2-technical-report",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/arc-agi-2-technical-report",
+    "id": "0af18999e69b5ee40fe2319c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-05-20T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "Technical context and description of the ARC-AGI-2 Benchmark",
+    "thread_id": null,
+    "title": "ARC-AGI-2 A New Challenge for Frontier AI Reasoning Systems",
+    "url": "https://arcprize.org/blog/arc-agi-2-technical-report"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/coding-llms-from-the-ground-up",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/coding-llms-from-the-ground-up-a-complete-course.html",
+    "id": "c6c7ae1d66895ab65681c2bf",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-05-10T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Why build an LLM from scratch? It's probably the best and most efficient way to learn how LLMs really work. Plus, many readers have told me they had a lot...",
+    "thread_id": null,
+    "title": "Coding LLMs from the Ground Up: A Complete Course",
+    "url": "https://magazine.sebastianraschka.com/p/coding-llms-from-the-ground-up"
+  }
+]

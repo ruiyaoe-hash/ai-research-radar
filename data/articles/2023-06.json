@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/falcon-finetuning.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/falcon-finetuning.html",
+    "id": "431cc7c17951d94477de6ecf",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-06-14T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I compare LoRA and two LLaMA-Adapter variants for instruction finetuning Falcon 7B on Alpaca, looking at training costs and sample responses.",
+    "thread_id": null,
+    "title": "Finetuning Falcon LLMs More Efficiently With LoRA and Adapters",
+    "url": "https://sebastianraschka.com/blog/2023/falcon-finetuning.html"
+  }
+]

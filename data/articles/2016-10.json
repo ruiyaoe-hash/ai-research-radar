@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2016/model-evaluation-selection-part3.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2016/model-evaluation-selection-part3.html",
+    "id": "8d290746e8ee4811f0e0c08c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2016-10-02T20:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Part 3 of the model evaluation series covering hyperparameter tuning, model selection, validation sets, k-fold cross-validation, and nested workflows.",
+    "thread_id": null,
+    "title": "Model evaluation, model selection, and algorithm selection in machine learning",
+    "url": "https://sebastianraschka.com/blog/2016/model-evaluation-selection-part3.html"
+  }
+]

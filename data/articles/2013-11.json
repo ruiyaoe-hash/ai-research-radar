@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2013_sqlite_database.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2013_sqlite_database.html",
+    "id": "447f349fb0f2f2875aeaf5c9",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2013-11-03T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I compare the time it takes to scan large text files line by line in Python with the time it takes to load and query the same data in SQLite.",
+    "thread_id": null,
+    "title": "SQLite",
+    "url": "https://sebastianraschka.com/Articles/2013_sqlite_database.html"
+  }
+]

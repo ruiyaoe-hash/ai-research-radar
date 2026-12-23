@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2018/semi-adversarial-nets-1.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2018/semi-adversarial-nets-1.html",
+    "id": "ff9f50a39b62f9919e0873ab",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2018-08-02T05:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We study whether semi-adversarial networks can make it harder to predict gender from face images while preserving face matching accuracy.",
+    "thread_id": null,
+    "title": "Generating Gender-Neutral Face Images with Semi-Adversarial Neural Networks to Enhance Privacy",
+    "url": "https://sebastianraschka.com/blog/2018/semi-adversarial-nets-1.html"
+  }
+]

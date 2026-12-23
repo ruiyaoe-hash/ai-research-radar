@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/lora-and-dora-from-scratch",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/lora-dora.html",
+    "id": "917ef2dba295b4f8c0a0603e",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-02-18T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Technical tutorial on LoRA and DoRA for parameter-efficient finetuning, with from-scratch PyTorch code and intuition for weight-decomposed low-rank adaptation.",
+    "thread_id": null,
+    "title": "Improving LoRA: Implementing Weight-Decomposed Low-Rank Adaptation (DoRA) from Scratch",
+    "url": "https://magazine.sebastianraschka.com/p/lora-and-dora-from-scratch"
+  }
+]

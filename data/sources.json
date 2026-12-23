@@ -1,0 +1,284 @@
+[
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "kind": "person",
+    "status": "active",
+    "website_url": "https://simonwillison.net/",
+    "x_handle": "simonw",
+    "feed_url": "https://simonwillison.net/atom/entries/",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss",
+      "grok_x"
+    ],
+    "research_domains": [
+      "engineering",
+      "coding",
+      "model-evaluation"
+    ],
+    "evidence_style": [
+      "hands-on-test",
+      "code"
+    ],
+    "known_limitations": [
+      "个人实践样本不等同于标准化基准"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "article"
+  },
+  {
+    "id": "nathan-lambert",
+    "name": "Nathan Lambert",
+    "kind": "person",
+    "status": "active",
+    "website_url": "https://www.interconnects.ai/",
+    "x_handle": "natolambert",
+    "feed_url": "https://www.interconnects.ai/feed",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss",
+      "grok_x"
+    ],
+    "research_domains": [
+      "post-training",
+      "reinforcement-learning",
+      "open-models"
+    ],
+    "evidence_style": [
+      "research-commentary",
+      "model-review"
+    ],
+    "known_limitations": [
+      "评论中的判断需要结合原始实验核验"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "article"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "kind": "person",
+    "status": "active",
+    "website_url": "https://sebastianraschka.com/",
+    "x_handle": "rasbt",
+    "feed_url": "https://sebastianraschka.com/rss_feed.xml",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss",
+      "grok_x"
+    ],
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "evidence_style": [
+      "technical-explanation",
+      "code"
+    ],
+    "known_limitations": [
+      "技术解读受所选模型和版本限制"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "article"
+  },
+  {
+    "id": "arvind-narayanan",
+    "name": "Arvind Narayanan",
+    "kind": "person",
+    "status": "active",
+    "website_url": "https://www.cs.princeton.edu/~arvindn/",
+    "x_handle": "random_walker",
+    "feed_url": null,
+    "feed_status": "needs_verification",
+    "collection_methods": [
+      "grok_x"
+    ],
+    "research_domains": [
+      "model-evaluation",
+      "societal-impact"
+    ],
+    "evidence_style": [
+      "evaluation-critique"
+    ],
+    "known_limitations": [
+      "社会影响结论依赖研究语境"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "article"
+  },
+  {
+    "id": "zvi-mowshowitz",
+    "name": "Zvi Mowshowitz",
+    "kind": "person",
+    "status": "active",
+    "website_url": "https://thezvi.substack.com/",
+    "x_handle": null,
+    "feed_url": "https://thezvi.substack.com/feed",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss"
+    ],
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "evidence_style": [
+      "commentary",
+      "risk-analysis"
+    ],
+    "known_limitations": [
+      "评论性判断需回溯引用来源"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "article"
+  },
+  {
+    "id": "epoch-ai",
+    "name": "Epoch AI",
+    "kind": "institution",
+    "status": "active",
+    "website_url": "https://epoch.ai/",
+    "x_handle": "EpochAIResearch",
+    "feed_url": "https://epoch.ai/atom.xml",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss",
+      "grok_x"
+    ],
+    "research_domains": [
+      "compute",
+      "model-evaluation",
+      "economic-impact"
+    ],
+    "evidence_style": [
+      "data-analysis",
+      "research-report"
+    ],
+    "known_limitations": [
+      "估算依赖数据与模型假设"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "report"
+  },
+  {
+    "id": "metr",
+    "name": "METR",
+    "kind": "institution",
+    "status": "active",
+    "website_url": "https://metr.org/",
+    "x_handle": "METR_Evals",
+    "feed_url": null,
+    "feed_status": "needs_verification",
+    "collection_methods": [
+      "grok_x"
+    ],
+    "research_domains": [
+      "agents",
+      "long-horizon",
+      "model-evaluation"
+    ],
+    "evidence_style": [
+      "task-evaluation"
+    ],
+    "known_limitations": [
+      "任务样本与现实工作存在差异"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "report"
+  },
+  {
+    "id": "artificial-analysis",
+    "name": "Artificial Analysis",
+    "kind": "institution",
+    "status": "active",
+    "website_url": "https://artificialanalysis.ai/",
+    "x_handle": "ArtificialAnlys",
+    "feed_url": null,
+    "feed_status": "needs_verification",
+    "collection_methods": [
+      "grok_x"
+    ],
+    "research_domains": [
+      "model-evaluation",
+      "cost",
+      "inference"
+    ],
+    "evidence_style": [
+      "benchmark",
+      "comparison"
+    ],
+    "known_limitations": [
+      "指标随模型版本与测试条件变化"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "report"
+  },
+  {
+    "id": "arc-prize",
+    "name": "ARC Prize",
+    "kind": "institution",
+    "status": "active",
+    "website_url": "https://arcprize.org/",
+    "x_handle": "arcprize",
+    "feed_url": "https://arcprize.org/feed.xml",
+    "feed_status": "verified",
+    "collection_methods": [
+      "rss",
+      "grok_x"
+    ],
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "evidence_style": [
+      "benchmark",
+      "competition"
+    ],
+    "known_limitations": [
+      "基准覆盖的任务范围有限"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "report"
+  },
+  {
+    "id": "uk-aisi",
+    "name": "UK AI Security Institute",
+    "kind": "institution",
+    "status": "active",
+    "website_url": "https://www.aisi.gov.uk/",
+    "x_handle": "AISecurityInst",
+    "feed_url": null,
+    "feed_status": "needs_verification",
+    "collection_methods": [
+      "grok_x"
+    ],
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis",
+      "model-evaluation"
+    ],
+    "evidence_style": [
+      "evaluation",
+      "research-report"
+    ],
+    "known_limitations": [
+      "公开材料可能仅覆盖部分评估条件"
+    ],
+    "relationships": [],
+    "priority": "core",
+    "content_type": "report"
+  }
+]
+

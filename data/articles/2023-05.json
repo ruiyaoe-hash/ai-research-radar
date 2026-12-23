@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/llm-mixed-precision-copy.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/llm-mixed-precision-copy.html",
+    "id": "c3ac33fd23d7e443df53ce3b",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-05-11T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We explore how mixed precision works in PyTorch, compare float16 and bfloat16, and measure how precision affects LLM finetuning and inference speed.",
+    "thread_id": null,
+    "title": "Accelerating Large Language Models with Mixed-Precision Techniques",
+    "url": "https://sebastianraschka.com/blog/2023/llm-mixed-precision-copy.html"
+  }
+]

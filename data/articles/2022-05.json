@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/pytorch-m1-gpu.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/pytorch-m1-gpu.html",
+    "id": "5e1ee5187e703e307c1c1ee8",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-05-18T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "In my 2022 PyTorch benchmark, the M1 Pro GPU trained VGG16 about 3.5 times as fast as the M1 Pro CPU on resized CIFAR-10 images.",
+    "thread_id": null,
+    "title": "Running PyTorch on the M1 GPU",
+    "url": "https://sebastianraschka.com/blog/2022/pytorch-m1-gpu.html"
+  }
+]

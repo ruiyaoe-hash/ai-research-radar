@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/from-gpt-2-to-gpt-oss.html",
+    "id": "6a28ccaef82d7ef5499a77a2",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-08-09T11:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "OpenAI just released their new open-weight LLMs this week: gpt-oss-120b and gpt-oss-20b, their first open-weight models since GPT-2 in 2019. And yes, thanks...",
+    "thread_id": null,
+    "title": "From GPT-2 to gpt-oss: Analyzing the Architectural Advances",
+    "url": "https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the"
+  },
+  {
+    "author": "Greg Kamradt",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings",
+    "id": "d28f23cf84b95aed4fd65389",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-08-19T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "One Month of Learnings Building Interactive Reasoning Benchmarks",
+    "thread_id": null,
+    "title": "ARC-AGI-3 Preview: 30-Day Learnings",
+    "url": "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings"
+  },
+  {
+    "author": "ARC Prize Team",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/hrm-analysis",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/hrm-analysis",
+    "id": "f94ce7ed06f88a529f3481c5",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-08-15T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "We scored on hidden tasks, ran ablations, and found that performance from the Hierarchical Reasoning Model comes from an unexpected source",
+    "thread_id": null,
+    "title": "The Hidden Drivers of HRM's Performance on ARC-AGI",
+    "url": "https://arcprize.org/blog/hrm-analysis"
+  }
+]

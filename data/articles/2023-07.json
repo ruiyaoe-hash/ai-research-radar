@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/pytorch-memory-optimization.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/pytorch-memory-optimization.html",
+    "id": "47615e02cdf2d2567d0a8bfd",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-07-01T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I measure how nine PyTorch techniques, including gradient accumulation, lower precision, and sharding, affect GPU memory use when training transformers.",
+    "thread_id": null,
+    "title": "Optimizing Memory Usage for Training LLMs and Vision Transformers in PyTorch",
+    "url": "https://sebastianraschka.com/blog/2023/pytorch-memory-optimization.html"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Mike Knoop",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/which-ai-reasoning-model-is-best",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/which-ai-reasoning-model-is-best",
+    "id": "873e64058fb43f1f9d881017",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-06-05T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "A technical analysis of frontier AI reasoning systems as of June 2025.",
+    "thread_id": null,
+    "title": "We tested every major AI reasoning system. There is no clear winner.",
+    "url": "https://arcprize.org/blog/which-ai-reasoning-model-is-best"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/coding-the-kv-cache-in-llms.html",
+    "id": "c40b6cdaa92d575b477e7e96",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-06-17T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "KV caches are one of the most critical techniques for efficient inference in LLMs in production. KV caches are an important component for compute-efficient...",
+    "thread_id": null,
+    "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+    "url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms"
+  }
+]

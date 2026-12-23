@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/ahead-of-ai-and-whats-next.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/ahead-of-ai-and-whats-next.html",
+    "id": "1187b4cd8843ee72ee0458af",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-10-15T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I explain why I started the monthly Ahead of AI newsletter and share what I was learning about running deep learning models in production.",
+    "thread_id": null,
+    "title": "Ahead Of AI, And What's Next?",
+    "url": "https://sebastianraschka.com/blog/2022/ahead-of-ai-and-whats-next.html"
+  }
+]

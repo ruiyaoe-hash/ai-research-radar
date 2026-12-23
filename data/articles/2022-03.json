@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/torchmetrics.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/torchmetrics.html",
+    "id": "28ca0eab3e52a99848732a9a",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-03-24T13:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "In TorchMetrics, update() accumulates statistics and forward() also returns the batch result. We use accuracy to see how both work with compute().",
+    "thread_id": null,
+    "title": "TorchMetrics",
+    "url": "https://sebastianraschka.com/blog/2022/torchmetrics.html"
+  }
+]

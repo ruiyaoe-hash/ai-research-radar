@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/instruction-pretraining-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/instruction-pretraining-llms.html",
+    "id": "58e7f38faacb1aeca27b4c1c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-07-20T06:03:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "This article covers a new, cost-effective method for generating data for instruction finetuning LLMs; instruction finetuning from scratch; pretraining LLMs...",
+    "thread_id": null,
+    "title": "Instruction Pretraining LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/instruction-pretraining-llms"
+  },
+  {
+    "author": "Oliver Schmid",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/community-newsletter-3",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/community-newsletter-3",
+    "id": "86dfe76b9a1855f3969a7f8c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-07-19T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "ARC Prize is a $1M+ competition towards open AGI progress.",
+    "thread_id": null,
+    "title": "Newsletter - New high score from MindsAI! Breaking the 40% barrier",
+    "url": "https://arcprize.org/blog/community-newsletter-3"
+  },
+  {
+    "author": "Oliver Schmid",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/community-newsletter-2",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/community-newsletter-2",
+    "id": "c5e5ae84dc75e87585e25e83",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-07-05T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "ARC Prize is a $1M+ competition towards open AGI progress.",
+    "thread_id": null,
+    "title": "Newsletter - Win hackathons with ARC-AGI",
+    "url": "https://arcprize.org/blog/community-newsletter-2"
+  }
+]

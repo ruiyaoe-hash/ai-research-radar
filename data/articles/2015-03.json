@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2015_singlelayer_neurons.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2015_singlelayer_neurons.html",
+    "id": "1682486ec4dc254e715584e8",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2015-03-24T10:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "History and fundamentals of single-layer neural networks and gradient descent, with Python implementations of the perceptron and ADALINE for classification.",
+    "thread_id": null,
+    "title": "Single-Layer Neural Networks and Gradient Descent",
+    "url": "https://sebastianraschka.com/Articles/2015_singlelayer_neurons.html"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2015_pca_in_3_steps.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2015_pca_in_3_steps.html",
+    "id": "600e19b2fcbe2cd3cfcd5e27",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2015-01-27T16:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Step-by-step PCA tutorial that explains standardization, covariance matrices, eigendecomposition, explained variance, and projection with Python code.",
+    "thread_id": null,
+    "title": "Principal Component Analysis",
+    "url": "https://sebastianraschka.com/Articles/2015_pca_in_3_steps.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_ensemble_classifier.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_ensemble_classifier.html",
+    "id": "c246311253cf22cd946a429e",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2015-01-11T18:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We combine logistic regression, naive Bayes, and a random forest on the Iris dataset and compare voting on class labels with averaging probabilities.",
+    "thread_id": null,
+    "title": "Implementing a Weighted Majority Rule Ensemble Classifier",
+    "url": "https://sebastianraschka.com/Articles/2014_ensemble_classifier.html"
+  }
+]

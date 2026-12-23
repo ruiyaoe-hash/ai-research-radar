@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/optimizing-LLMs-dataset-perspective.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/optimizing-LLMs-dataset-perspective.html",
+    "id": "087f5ef23ef981d852adac2f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-09-15T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Practical guide to improving LLM finetuning with better instruction datasets, covering data curation, prompt-output pairs, synthetic data, and experiment ideas.",
+    "thread_id": null,
+    "title": "Optimizing LLMs From a Dataset Perspective",
+    "url": "https://sebastianraschka.com/blog/2023/optimizing-LLMs-dataset-perspective.html"
+  }
+]

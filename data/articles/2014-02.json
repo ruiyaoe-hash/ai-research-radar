@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_openeye_alignments_overlays.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_openeye_alignments_overlays.html",
+    "id": "8b2ce3abbf1aa58498b82d36",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-02-23T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I use OpenEye tools to align molecules by a shared substructure and find the best overlay between two sets of low-energy conformers.",
+    "thread_id": null,
+    "title": "Using OpenEye software for substructure alignments",
+    "url": "https://sebastianraschka.com/Articles/2014_openeye_alignments_overlays.html"
+  }
+]

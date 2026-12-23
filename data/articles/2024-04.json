@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/using-and-finetuning-pretrained-transformers",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/using-finetuning-transformers.html",
+    "id": "5ac55d6470881713c9af0085",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-04-20T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Guide to using and finetuning pretrained transformers, comparing feature extraction, prompt-based use, full finetuning, and parameter-efficient LLM adaptation.",
+    "thread_id": null,
+    "title": "Using and Finetuning Pretrained Transformers",
+    "url": "https://magazine.sebastianraschka.com/p/using-and-finetuning-pretrained-transformers"
+  }
+]

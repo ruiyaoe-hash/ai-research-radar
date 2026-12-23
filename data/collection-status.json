@@ -1,0 +1,53 @@
+{
+  "last_run_at": "2026-12-23T06:11:00Z",
+  "sources": {
+    "arc-prize": {
+      "added": 39,
+      "checked_at": "2026-12-23T06:10:54Z",
+      "etag": null,
+      "last_modified": null,
+      "last_success_at": "2026-12-23T06:10:54Z",
+      "state": "ok"
+    },
+    "epoch-ai": {
+      "added": 50,
+      "checked_at": "2026-12-23T06:10:52Z",
+      "etag": "\"e91f5e00b0aadb0895db5b47f0c5a43e\"",
+      "last_modified": null,
+      "last_success_at": "2026-12-23T06:10:52Z",
+      "state": "ok"
+    },
+    "nathan-lambert": {
+      "added": 20,
+      "checked_at": "2026-12-23T06:10:01Z",
+      "etag": "W/\"87970-5L24w4ok+f+jV1ro6kgqBlUEfLE\"",
+      "last_modified": null,
+      "last_success_at": "2026-12-23T06:10:01Z",
+      "state": "ok"
+    },
+    "sebastian-raschka": {
+      "added": 181,
+      "checked_at": "2026-12-23T06:10:07Z",
+      "etag": null,
+      "last_modified": "Tue, 22 Dec 2026 17:01:03 GMT",
+      "last_success_at": "2026-12-23T06:10:07Z",
+      "state": "ok"
+    },
+    "simon-willison": {
+      "added": 15,
+      "checked_at": "2026-12-23T06:09:57Z",
+      "etag": null,
+      "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
+      "last_success_at": "2026-12-23T06:09:57Z",
+      "state": "ok"
+    },
+    "zvi-mowshowitz": {
+      "added": 20,
+      "checked_at": "2026-12-23T06:10:12Z",
+      "etag": "W/\"1f464d-/DDpfZyEdcGpoU/Z9vbp0ARQUAs\"",
+      "last_modified": null,
+      "last_success_at": "2026-12-23T06:10:12Z",
+      "state": "ok"
+    }
+  }
+}

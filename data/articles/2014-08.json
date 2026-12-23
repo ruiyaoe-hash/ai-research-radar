@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_intro_supervised_learning.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_intro_supervised_learning.html",
+    "id": "666e941fad3dd2cc8b79182b",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-08-25T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "We follow a supervised learning project from raw data to predictions, covering feature extraction, cross-validation, tuning, and error metrics.",
+    "thread_id": null,
+    "title": "Predictive modeling, supervised machine learning, and pattern classification",
+    "url": "https://sebastianraschka.com/Articles/2014_intro_supervised_learning.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_python_lda.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_python_lda.html",
+    "id": "88f194f137d0194bdb33de84",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-08-03T16:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Step-by-step Linear Discriminant Analysis tutorial covering scatter matrices, eigenvectors, class separation, dimensionality reduction, and Python code.",
+    "thread_id": null,
+    "title": "Linear Discriminant Analysis",
+    "url": "https://sebastianraschka.com/Articles/2014_python_lda.html"
+  }
+]

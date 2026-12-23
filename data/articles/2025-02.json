@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Greg Kamradt",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/snakebench",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/snakebench",
+    "id": "052392da07a8c4efea7a6f43",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-02-14T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "An experimental benchmark that measure LLMs in a snake battle",
+    "thread_id": null,
+    "title": "ARC Prize Side Quest - Snakebench",
+    "url": "https://arcprize.org/blog/snakebench"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/understanding-reasoning-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/understanding-reasoning-llms.html",
+    "id": "1a9cce764cdd3cae89413dcb",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-02-05T06:03:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Overview of four ways to build reasoning-capable LLMs, including inference-time scaling, supervised finetuning, reinforcement learning, and search-based methods.",
+    "thread_id": null,
+    "title": "Understanding Reasoning LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms"
+  },
+  {
+    "author": "ARC Prize",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/donate",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/donate",
+    "id": "a282bec27eb2f5414a4afc3f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-02-24T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "",
+    "thread_id": null,
+    "title": "Announcing Public Donations",
+    "url": "https://arcprize.org/blog/donate"
+  }
+]

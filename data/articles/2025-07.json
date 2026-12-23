@@ -1,0 +1,83 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/llm-research-papers-the-2025-list-january-to-june.html",
+    "id": "16bcfbefc09f857971bc399f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-07-01T06:06:11Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "The latest in LLM research with a hand-curated, topic-organized list of over 200 research papers from 2025.",
+    "thread_id": null,
+    "title": "LLM Research Papers: The 2025 List (January to June)",
+    "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one"
+  },
+  {
+    "author": "Lauren Wagner",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/arc-prize-response-to-ai-action-plan",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/arc-prize-response-to-ai-action-plan",
+    "id": "19cdd533f9d2e4d069c9afde",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-07-29T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "ARC Prize Response To AI Action Plan",
+    "thread_id": null,
+    "title": "ARC Prize Foundation Statement on the US AI Action Plan",
+    "url": "https://arcprize.org/blog/arc-prize-response-to-ai-action-plan"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/the-big-llm-architecture-comparison.html",
+    "id": "b242df055f796634c2c406f1",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-07-19T06:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "It has been seven years since the original GPT architecture was developed. At first glance, looking back at GPT-2 (2019) and forward to DeepSeek-V3 and...",
+    "thread_id": null,
+    "title": "The Big LLM Architecture Comparison",
+    "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison"
+  }
+]

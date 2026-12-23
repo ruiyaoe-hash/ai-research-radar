@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_sqlite_in_python_tutorial.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_sqlite_in_python_tutorial.html",
+    "id": "3e04e198e9f74b9dfe71daea",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-03-07T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Complete SQLite guide for Python: creating databases, running queries, bulk inserts, pandas integration, and tips for working with large datasets.",
+    "thread_id": null,
+    "title": "A thorough guide to SQLite database operations in Python",
+    "url": "https://sebastianraschka.com/Articles/2014_sqlite_in_python_tutorial.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_install_python_sci_pkgs.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_install_python_sci_pkgs.html",
+    "id": "b8f59987751b089299d742f9",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-03-13T09:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "In 2014, I documented how I installed NumPy, SciPy, Matplotlib, and IPython for Python 3 on OS X Mavericks, including how to set up a Fortran compiler.",
+    "thread_id": null,
+    "title": "Installing Scientific Packages for Python3 on MacOS 10.9 Mavericks",
+    "url": "https://sebastianraschka.com/Articles/2014_install_python_sci_pkgs.html"
+  }
+]

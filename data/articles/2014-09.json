@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_kernel_pca.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_kernel_pca.html",
+    "id": "fbad2222e31f9ac5de23f3f0",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-09-14T20:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Tutorial on kernel methods and nonlinear dimensionality reduction with RBF kernel PCA, including the kernel trick and a Python implementation.",
+    "thread_id": null,
+    "title": "Kernel tricks and nonlinear dimensionality reduction via RBF kernel PCA",
+    "url": "https://sebastianraschka.com/Articles/2014_kernel_pca.html"
+  }
+]

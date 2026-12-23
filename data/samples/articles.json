@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sample-01",
+    "source_id": "sample",
+    "source_name": "示例研究机构",
+    "source_kind": "institution",
+    "platform": "website",
+    "content_type": "report",
+    "title": "示例｜如何阅读模型评测报告",
+    "url": "https://example.org/radar-sample",
+    "author": "示例作者",
+    "published_at": "2026-01-02T08:00:00Z",
+    "captured_at": "2026-01-02T09:00:00Z",
+    "text_excerpt": "这是一条虚构的演示记录，用于展示证据、方法和局限的呈现方式。",
+    "research_domains": [
+      "model-evaluation"
+    ],
+    "importance": null,
+    "ai_analysis": null,
+    "thread_id": null,
+    "sample": true
+  },
+  {
+    "id": "sample-02",
+    "source_id": "sample",
+    "source_name": "示例研究者",
+    "source_kind": "person",
+    "platform": "x",
+    "content_type": "thread",
+    "title": "示例｜长程任务的观察记录",
+    "url": "https://example.org/radar-sample-thread",
+    "author": "示例作者",
+    "published_at": "2026-01-01T08:00:00Z",
+    "captured_at": "2026-01-02T09:00:00Z",
+    "text_excerpt": "这是一条虚构的线程示例。采集后的真实内容会自动替换演示列表。",
+    "research_domains": [
+      "long-horizon",
+      "agents"
+    ],
+    "importance": null,
+    "ai_analysis": null,
+    "thread_id": "sample-thread",
+    "sample": true
+  }
+]
+

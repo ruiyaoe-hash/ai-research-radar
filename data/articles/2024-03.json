@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/research-papers-in-february-2024",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/research-papers-in-february-2024.html",
+    "id": "02041c8578e470231c9e01fd",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-03-03T06:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Once again, this has been an exciting month in AI research. This month, I'm covering two new openly available LLMs, insights into small finetuned LLMs, and...",
+    "thread_id": null,
+    "title": "Research Papers in February 2024",
+    "url": "https://magazine.sebastianraschka.com/p/research-papers-in-february-2024"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/tips-for-llm-pretraining-and-evaluating-rms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/research-papers-in-march-2024.html",
+    "id": "5392d17ff6e0fd261c7436f3",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-03-31T06:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "It's another month in AI research, and it's hard to pick favorites. This month, I am going over a paper that discusses strategies for the continued...",
+    "thread_id": null,
+    "title": "Tips for LLM Pretraining and Evaluating Reward Models",
+    "url": "https://magazine.sebastianraschka.com/p/tips-for-llm-pretraining-and-evaluating-rms"
+  }
+]

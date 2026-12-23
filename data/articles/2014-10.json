@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/Articles/2014_naive_bayes_1.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/Articles/2014_naive_bayes_1.html",
+    "id": "4c61e37acdf6b54a517237a4",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2014-10-04T22:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "How does naive Bayes classify a text message as spam? We work through word counts, class priors, and additive smoothing in a small example.",
+    "thread_id": null,
+    "title": "Naive Bayes and Text Classification",
+    "url": "https://sebastianraschka.com/Articles/2014_naive_bayes_1.html"
+  }
+]

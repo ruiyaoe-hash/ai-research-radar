@@ -1,0 +1,56 @@
+[
+  {
+    "author": "ARC Prize Team",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/2024-university-tour-recap",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/2024-university-tour-recap",
+    "id": "1a36cb03251a5ce4c913ec14",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-10-23T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "Tour highlights and credits",
+    "thread_id": null,
+    "title": "ARC Prize 2024 University Tour Recap",
+    "url": "https://arcprize.org/blog/2024-university-tour-recap"
+  },
+  {
+    "author": "ARC Prize Team",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/beat-arc-agi-deep-learning-and-program-synthesis",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/beat-arc-agi-deep-learning-and-program-synthesis",
+    "id": "5c32cad79948f1e7bc052bb2",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-10-28T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "Deep learning is not enough to beat ARC Prize. We need something more. Knoop and Chollet lay out a path via Program Synthesis to beating the benchmark.",
+    "thread_id": null,
+    "title": "How to Beat ARC-AGI by Combining Deep Learning and Program Synthesis",
+    "url": "https://arcprize.org/blog/beat-arc-agi-deep-learning-and-program-synthesis"
+  }
+]

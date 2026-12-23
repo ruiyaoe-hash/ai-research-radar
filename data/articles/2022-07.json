@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/batch-size-2.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/batch-size-2.html",
+    "id": "0a88e1061f1a9e02cff79295",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-07-05T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I trained MobileNetV3 on CIFAR-10 using V100 GPUs. Batch sizes of 127, 128, and 129 made little difference to training time in this benchmark.",
+    "thread_id": null,
+    "title": "No, We Don't Have to Choose Batch Sizes As Powers Of 2",
+    "url": "https://sebastianraschka.com/blog/2022/batch-size-2.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2022/deep-learning-for-tabular-data.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2022/deep-learning-for-tabular-data.html",
+    "id": "70cff859797ec18180505d5c",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2022-07-24T07:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "How do TabPFN, TabNet, and other neural networks compare with tree-based models on tabular data? I go through the papers and point out a few caveats.",
+    "thread_id": null,
+    "title": "A Short Chronology Of Deep Learning For Tabular Data",
+    "url": "https://sebastianraschka.com/blog/2022/deep-learning-for-tabular-data.html"
+  }
+]

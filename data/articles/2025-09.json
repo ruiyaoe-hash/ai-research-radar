@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/qwen3-from-scratch",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/qwen3-from-scratch.html",
+    "id": "eee5df5362e234e49f5b3ad1",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-09-06T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Previously, I compared the most notable open-weight architectures of 2025 in The Big LLM Architecture Comparison. Then, I zoomed in and discussed the...",
+    "thread_id": null,
+    "title": "Understanding and Implementing Qwen3 From Scratch",
+    "url": "https://magazine.sebastianraschka.com/p/qwen3-from-scratch"
+  }
+]

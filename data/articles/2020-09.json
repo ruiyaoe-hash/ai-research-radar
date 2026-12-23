@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2020/numpy-intro.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2020/numpy-intro.html",
+    "id": "02c75ff65d744fde34b3e75d",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2020-09-27T17:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Beginner's guide to NumPy and Matplotlib for scientific computing: arrays, indexing, broadcasting, linear algebra, and plotting with Python code examples.",
+    "thread_id": null,
+    "title": "Scientific Computing in Python: Introduction to NumPy and Matplotlib",
+    "url": "https://sebastianraschka.com/blog/2020/numpy-intro.html"
+  }
+]

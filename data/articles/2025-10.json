@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2025/dgx-impressions.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/dgx-impressions.html",
+    "id": "35ef4ecb2e01e8a1c80a0f6f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-10-29T00:06:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I compare the DGX Spark and M4 Pro Mac Mini in PyTorch, timing 0.6B LLM inference with and without a KV cache and training a 355M model.",
+    "thread_id": null,
+    "title": "DGX Spark and Mac Mini for Local PyTorch Development",
+    "url": "https://sebastianraschka.com/blog/2025/dgx-impressions.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2025/llm-evaluation-4-approaches.html",
+    "id": "7fd9bbaab7b5efe914e8f78b",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2025-10-05T00:06:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Multiple-Choice Benchmarks, Verifiers, Leaderboards, and LLM Judges with Code Examples",
+    "thread_id": null,
+    "title": "Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)",
+    "url": "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
+  }
+]

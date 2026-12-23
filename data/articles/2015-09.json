@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2015/writing-pymle.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2015/writing-pymle.html",
+    "id": "2d787f0893bdb7d236e71e37",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2015-09-24T10:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I look back at writing Python Machine Learning, from sketching the chapters on paper to finding time to write alongside my research.",
+    "thread_id": null,
+    "title": "Writing 'Python Machine Learning'",
+    "url": "https://sebastianraschka.com/blog/2015/writing-pymle.html"
+  }
+]

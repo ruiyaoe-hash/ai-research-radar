@@ -1,0 +1,29 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/how-good-are-the-latest-open-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/how-good-open-llm.html",
+    "id": "67e5fd7a884c08dc799512c7",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-05-12T06:03:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "What a month! We had four major open LLM releases: Mixtral, Meta AI's Llama 3, Microsoft's Phi-3, and Apple's OpenELM. In my new article, I review and...",
+    "thread_id": null,
+    "title": "How Good Are the Latest Open LLMs? And Is DPO Better Than PPO?",
+    "url": "https://magazine.sebastianraschka.com/p/how-good-are-the-latest-open-llms"
+  }
+]

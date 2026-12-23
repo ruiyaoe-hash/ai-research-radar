@@ -1,0 +1,56 @@
+[
+  {
+    "author": "ARC Prize Team",
+    "captured_at": "2026-12-23T06:10:54Z",
+    "content_type": "report",
+    "dedupe_key": "url:https://arcprize.org/blog/2024-code-submissions-closed",
+    "evidence_type": null,
+    "feed_guid": "https://arcprize.org/blog/2024-code-submissions-closed",
+    "id": "5d6dd5fa8ab42100f8973bd6",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-11-11T00:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "reasoning",
+      "generalization",
+      "model-evaluation"
+    ],
+    "sample": false,
+    "source_id": "arc-prize",
+    "source_kind": "institution",
+    "source_name": "ARC Prize",
+    "tags": [],
+    "text_excerpt": "Leaderboard verification in progress.",
+    "thread_id": null,
+    "title": "2024 Code Submissions Closed",
+    "url": "https://arcprize.org/blog/2024-code-submissions-closed"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://magazine.sebastianraschka.com/p/understanding-multimodal-llms",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2024/understanding-multimodal-llms.html",
+    "id": "f37da867a5bab4245833d260",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2024-11-03T06:03:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "There has been a lot of new research on the multimodal LLM front, including the latest Llama 3.2 vision models, which employ diverse architectural...",
+    "thread_id": null,
+    "title": "Understanding Multimodal LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-multimodal-llms"
+  }
+]

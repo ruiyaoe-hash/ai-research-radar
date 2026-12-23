@@ -1,0 +1,56 @@
+[
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/llm-finetuning-llama-adapter.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/llm-finetuning-llama-adapter.html",
+    "id": "31c0afafb9f56cb3acdbc840",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-04-12T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Which parameters do we train when finetuning an LLM? We compare prompt tuning, prefix tuning, and adapters, then look at how LLaMA-Adapter works.",
+    "thread_id": null,
+    "title": "Understanding Parameter-Efficient Finetuning of Large Language Models: From Prefix Tuning to LLaMA-Adapters",
+    "url": "https://sebastianraschka.com/blog/2023/llm-finetuning-llama-adapter.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-23T06:10:07Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2023/llm-finetuning-lora.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2023/llm-finetuning-lora.html",
+    "id": "4b7bd7a32b0e20643e350881",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2023-04-26T08:00:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "LoRA learns a weight update as the product of two small matrices. We implement it and compare it with full finetuning and LLaMA-Adapter on LLaMA 7B.",
+    "thread_id": null,
+    "title": "Parameter-Efficient LLM Finetuning With Low-Rank Adaptation (LoRA)",
+    "url": "https://sebastianraschka.com/blog/2023/llm-finetuning-lora.html"
+  }
+]
