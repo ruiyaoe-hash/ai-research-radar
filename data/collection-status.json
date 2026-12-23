@@ -1,48 +1,48 @@
 {
-  "last_run_at": "2026-12-23T08:04:16Z",
+  "last_run_at": "2026-12-23T15:54:21Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-23T08:04:16Z",
+      "checked_at": "2026-12-23T15:54:20Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-23T08:04:16Z",
+      "last_success_at": "2026-12-23T15:54:20Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2026-12-23T08:04:16Z",
+      "checked_at": "2026-12-23T15:54:20Z",
       "etag": "\"e91f5e00b0aadb0895db5b47f0c5a43e\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T08:04:16Z",
+      "last_success_at": "2026-12-23T15:54:20Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-23T08:04:15Z",
-      "etag": "W/\"87970-GkXiJNVYgNYQwRmwN8nLxO2QNw0\"",
+      "checked_at": "2026-12-23T15:54:19Z",
+      "etag": "W/\"87970-kJZaGid7xbwE9Tw5TZXLcz6fOd0\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T08:04:15Z",
+      "last_success_at": "2026-12-23T15:54:19Z",
       "state": "ok"
     },
     "sebastian-raschka": {
       "added": 0,
-      "checked_at": "2026-12-23T08:04:16Z",
+      "checked_at": "2026-12-23T15:54:20Z",
       "etag": null,
-      "last_modified": "Tue, 22 Dec 2026 17:01:03 GMT",
-      "last_success_at": "2026-12-23T08:04:16Z",
-      "state": "unchanged"
+      "last_modified": "Wed, 23 Dec 2026 15:29:02 GMT",
+      "last_success_at": "2026-12-23T15:54:20Z",
+      "state": "ok"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-23T08:04:15Z",
+      "checked_at": "2026-12-23T15:54:19Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-23T08:04:15Z",
+      "last_success_at": "2026-12-23T15:54:19Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2026-12-23T08:04:16Z",
+      "checked_at": "2026-12-23T15:54:20Z",
       "error": "HTTPError",
       "last_success_at": "2026-12-23T06:10:12Z",
       "state": "error"
