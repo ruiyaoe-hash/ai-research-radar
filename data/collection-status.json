@@ -1,48 +1,48 @@
 {
-  "last_run_at": "2026-12-23T15:54:21Z",
+  "last_run_at": "2026-12-23T20:58:55Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-23T15:54:20Z",
+      "checked_at": "2026-12-23T20:58:54Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-23T15:54:20Z",
+      "last_success_at": "2026-12-23T20:58:54Z",
       "state": "ok"
     },
     "epoch-ai": {
-      "added": 0,
-      "checked_at": "2026-12-23T15:54:20Z",
-      "etag": "\"e91f5e00b0aadb0895db5b47f0c5a43e\"",
+      "added": 2,
+      "checked_at": "2026-12-23T20:58:54Z",
+      "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T15:54:20Z",
-      "state": "unchanged"
+      "last_success_at": "2026-12-23T20:58:54Z",
+      "state": "ok"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-23T15:54:19Z",
-      "etag": "W/\"87970-kJZaGid7xbwE9Tw5TZXLcz6fOd0\"",
+      "checked_at": "2026-12-23T20:58:53Z",
+      "etag": "W/\"87970-qAORVVKOlq742P/0lsQbZt9xOYk\"",
       "last_modified": null,
-      "last_success_at": "2026-12-23T15:54:19Z",
+      "last_success_at": "2026-12-23T20:58:53Z",
       "state": "ok"
     },
     "sebastian-raschka": {
       "added": 0,
-      "checked_at": "2026-12-23T15:54:20Z",
+      "checked_at": "2026-12-23T20:58:54Z",
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 15:29:02 GMT",
-      "last_success_at": "2026-12-23T15:54:20Z",
+      "last_modified": "Wed, 23 Dec 2026 20:31:39 GMT",
+      "last_success_at": "2026-12-23T20:58:54Z",
       "state": "ok"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-23T15:54:19Z",
+      "checked_at": "2026-12-23T20:58:53Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-23T15:54:19Z",
+      "last_success_at": "2026-12-23T20:58:53Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2026-12-23T15:54:20Z",
+      "checked_at": "2026-12-23T20:58:54Z",
       "error": "HTTPError",
       "last_success_at": "2026-12-23T06:10:12Z",
       "state": "error"
