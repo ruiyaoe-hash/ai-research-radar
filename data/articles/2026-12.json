@@ -53,6 +53,32 @@
     "url": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace"
   },
   {
+    "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-24T15:16:45Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/how-not-to-torture-minds",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+    "id": "0597b3286e872b41fccae00b",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-23T22:02:59Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "There are many debates going on about how to approach alignment, in various senses.",
+    "thread_id": null,
+    "title": "How Not To Torture Minds",
+    "url": "https://thezvi.substack.com/p/how-not-to-torture-minds"
+  },
+  {
     "author": "Simon Chen",
     "captured_at": "2026-12-23T06:10:52Z",
     "content_type": "report",
@@ -422,6 +448,33 @@
     "thread_id": null,
     "title": "Pacing the Frontier or Pulling Up the Ladder?",
     "url": "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-24T15:16:45Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+    "id": "46a378e2180711bb6f69e323",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-24T14:15:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory use and speculative decoding speed for up to 1M tokens.",
+    "thread_id": null,
+    "title": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+    "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html"
   },
   {
     "author": "Avery Yen",
@@ -1413,6 +1466,32 @@
     "thread_id": null,
     "title": "We Have HR Departments. How About Cybersecurity Departments?",
     "url": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html"
+  },
+  {
+    "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-24T15:16:45Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+    "id": "e30b7290d64260c9846f2926",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-24T13:58:27Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "Things are even faster and more out of control.",
+    "thread_id": null,
+    "title": "AI #200: Inside the OODA Loop",
+    "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop"
   },
   {
     "author": "Sebastian Raschka",
