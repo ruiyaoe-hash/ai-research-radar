@@ -1,51 +1,53 @@
 {
-  "last_run_at": "2026-12-24T20:46:02Z",
+  "last_run_at": "2026-12-25T00:58:28Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-24T20:46:01Z",
+      "checked_at": "2026-12-25T00:58:28Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-24T20:46:01Z",
+      "last_success_at": "2026-12-25T00:58:28Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2026-12-24T20:46:01Z",
+      "checked_at": "2026-12-25T00:58:27Z",
       "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2026-12-24T20:46:01Z",
+      "last_success_at": "2026-12-25T00:58:27Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-24T20:46:01Z",
-      "etag": "W/\"87970-F7pQ3boXlc8t55X5WCGZh0AhvOA\"",
+      "checked_at": "2026-12-25T00:58:27Z",
+      "etag": "W/\"87970-9MJLzvMo4LOl9Xy+8wsDO2waPX8\"",
       "last_modified": null,
-      "last_success_at": "2026-12-24T20:46:01Z",
+      "last_success_at": "2026-12-25T00:58:27Z",
       "state": "ok"
     },
     "sebastian-raschka": {
       "added": 0,
-      "checked_at": "2026-12-24T20:46:01Z",
+      "checked_at": "2026-12-25T00:58:27Z",
       "etag": null,
       "last_modified": "Thu, 24 Dec 2026 14:16:36 GMT",
-      "last_success_at": "2026-12-24T20:46:01Z",
+      "last_success_at": "2026-12-25T00:58:27Z",
       "state": "unchanged"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-24T20:46:00Z",
+      "checked_at": "2026-12-25T00:58:27Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-24T20:46:00Z",
+      "last_success_at": "2026-12-25T00:58:27Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2026-12-24T20:46:01Z",
-      "error": "HTTPError",
-      "last_success_at": "2026-12-24T15:16:45Z",
-      "state": "error"
+      "added": 0,
+      "checked_at": "2026-12-25T00:58:27Z",
+      "etag": "W/\"1ed977-8OIroj+zol9ozXvnNIaNCjuv2Tk\"",
+      "last_modified": null,
+      "last_success_at": "2026-12-25T00:58:27Z",
+      "state": "ok"
     }
   }
 }
