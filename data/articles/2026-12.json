@@ -266,6 +266,32 @@
   },
   {
     "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-28T18:00:00Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/ode-to-a-wedding",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/ode-to-a-wedding",
+    "id": "2200a718bbc955e68270406f",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-27T18:14:08Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+    "thread_id": null,
+    "title": "Ode to a Wedding",
+    "url": "https://thezvi.substack.com/p/ode-to-a-wedding"
+  },
+  {
+    "author": "Zvi Mowshowitz",
     "captured_at": "2026-12-23T06:10:12Z",
     "content_type": "article",
     "dedupe_key": "url:https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
@@ -639,6 +665,32 @@
   },
   {
     "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-28T18:00:00Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "id": "5db1eac6a4effd9ea2cabe6a",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-26T17:48:47Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+    "thread_id": null,
+    "title": "METR at Anthropic: The Misalignment Report",
+    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment"
+  },
+  {
+    "author": "Zvi Mowshowitz",
     "captured_at": "2026-12-23T06:10:12Z",
     "content_type": "article",
     "dedupe_key": "url:https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
@@ -743,6 +795,32 @@
     "thread_id": null,
     "title": "Where Does Europe Fit Into the Open-Weight LLM Timeline?",
     "url": "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html"
+  },
+  {
+    "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-28T18:00:00Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+    "id": "67cd1f858fc73cac0a00ad04",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-28T12:49:35Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "I am a fan of both Opus 5.6 and Astra 6.3.",
+    "thread_id": null,
+    "title": "Claude Opus 5.6 Is Capable But Troubled",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
   },
   {
     "author": "Zvi Mowshowitz",
@@ -877,6 +955,33 @@
     "thread_id": null,
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+  },
+  {
+    "author": "Sebastian Raschka",
+    "captured_at": "2026-12-28T17:59:59Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+    "evidence_type": null,
+    "feed_guid": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+    "id": "90d57d19e7d2497ceef10ef2",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-28T15:06:00Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "architecture",
+      "training",
+      "inference"
+    ],
+    "sample": false,
+    "source_id": "sebastian-raschka",
+    "source_kind": "person",
+    "source_name": "Sebastian Raschka",
+    "tags": [],
+    "text_excerpt": "Of the 110 open-weight LLMs I looked at in 2026, 88% of those below 100B parameters use GQA, and 68% of those at 500B or above use MLA.",
+    "thread_id": null,
+    "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+    "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html"
   },
   {
     "author": "Zvi Mowshowitz",

@@ -1,51 +1,53 @@
 {
-  "last_run_at": "2026-12-28T07:10:06Z",
+  "last_run_at": "2026-12-28T18:00:00Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-28T07:10:06Z",
+      "checked_at": "2026-12-28T18:00:00Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-28T07:10:06Z",
+      "last_success_at": "2026-12-28T18:00:00Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2026-12-28T07:10:06Z",
+      "checked_at": "2026-12-28T18:00:00Z",
       "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2026-12-28T07:10:06Z",
+      "last_success_at": "2026-12-28T18:00:00Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-28T07:10:05Z",
-      "etag": "W/\"87970-Y7EyqjvtD4SiZjL8mpwszSkGHhU\"",
+      "checked_at": "2026-12-28T17:59:59Z",
+      "etag": "W/\"87970-sqRxe9kNHLBOb+RsvMMxlT5ewPw\"",
       "last_modified": null,
-      "last_success_at": "2026-12-28T07:10:05Z",
+      "last_success_at": "2026-12-28T17:59:59Z",
       "state": "ok"
     },
     "sebastian-raschka": {
-      "added": 0,
-      "checked_at": "2026-12-28T07:10:05Z",
+      "added": 1,
+      "checked_at": "2026-12-28T17:59:59Z",
       "etag": null,
-      "last_modified": "Sun, 27 Dec 2026 03:15:15 GMT",
-      "last_success_at": "2026-12-28T07:10:05Z",
-      "state": "unchanged"
+      "last_modified": "Mon, 28 Dec 2026 15:15:14 GMT",
+      "last_success_at": "2026-12-28T17:59:59Z",
+      "state": "ok"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-28T07:10:05Z",
+      "checked_at": "2026-12-28T17:59:59Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-28T07:10:05Z",
+      "last_success_at": "2026-12-28T17:59:59Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2026-12-28T07:10:05Z",
-      "error": "HTTPError",
-      "last_success_at": "2026-12-25T20:25:49Z",
-      "state": "error"
+      "added": 3,
+      "checked_at": "2026-12-28T18:00:00Z",
+      "etag": "W/\"241524-1byGnrFyTbGUHf+qNboP+DJVhJU\"",
+      "last_modified": null,
+      "last_success_at": "2026-12-28T18:00:00Z",
+      "state": "ok"
     }
   }
 }
