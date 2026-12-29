@@ -1,53 +1,51 @@
 {
-  "last_run_at": "2026-12-28T18:00:00Z",
+  "last_run_at": "2026-12-29T01:36:04Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-29T01:36:03Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-28T18:00:00Z",
+      "last_success_at": "2026-12-29T01:36:03Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2026-12-28T18:00:00Z",
+      "checked_at": "2026-12-29T01:36:03Z",
       "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2026-12-28T18:00:00Z",
+      "last_success_at": "2026-12-29T01:36:03Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-28T17:59:59Z",
-      "etag": "W/\"87970-sqRxe9kNHLBOb+RsvMMxlT5ewPw\"",
+      "checked_at": "2026-12-29T01:36:03Z",
+      "etag": "W/\"87970-mFaSi2PeLHXzruKMAq6gwZ8lCSQ\"",
       "last_modified": null,
-      "last_success_at": "2026-12-28T17:59:59Z",
+      "last_success_at": "2026-12-29T01:36:03Z",
       "state": "ok"
     },
     "sebastian-raschka": {
-      "added": 1,
-      "checked_at": "2026-12-28T17:59:59Z",
+      "added": 0,
+      "checked_at": "2026-12-29T01:36:03Z",
       "etag": null,
       "last_modified": "Mon, 28 Dec 2026 15:15:14 GMT",
-      "last_success_at": "2026-12-28T17:59:59Z",
-      "state": "ok"
+      "last_success_at": "2026-12-29T01:36:03Z",
+      "state": "unchanged"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-28T17:59:59Z",
+      "checked_at": "2026-12-29T01:36:03Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-28T17:59:59Z",
+      "last_success_at": "2026-12-29T01:36:03Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "added": 3,
-      "checked_at": "2026-12-28T18:00:00Z",
-      "etag": "W/\"241524-1byGnrFyTbGUHf+qNboP+DJVhJU\"",
-      "last_modified": null,
+      "checked_at": "2026-12-29T01:36:03Z",
+      "error": "HTTPError",
       "last_success_at": "2026-12-28T18:00:00Z",
-      "state": "ok"
+      "state": "error"
     }
   }
 }
