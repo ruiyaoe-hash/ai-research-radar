@@ -1,48 +1,48 @@
 {
-  "last_run_at": "2026-12-29T08:57:29Z",
+  "last_run_at": "2026-12-29T16:56:29Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2026-12-29T08:57:28Z",
+      "checked_at": "2026-12-29T16:56:28Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2026-12-29T08:57:28Z",
+      "last_success_at": "2026-12-29T16:56:28Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2026-12-29T08:57:28Z",
+      "checked_at": "2026-12-29T16:56:28Z",
       "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2026-12-29T08:57:28Z",
+      "last_success_at": "2026-12-29T16:56:28Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2026-12-29T08:57:28Z",
-      "etag": "W/\"87970-jG1gmqqxns/u8S/JhowaWJvaJsw\"",
+      "checked_at": "2026-12-29T16:56:28Z",
+      "etag": "W/\"87970-9zBV0AxDXdhKh7nxzzXlRN2HlyA\"",
       "last_modified": null,
-      "last_success_at": "2026-12-29T08:57:28Z",
+      "last_success_at": "2026-12-29T16:56:28Z",
       "state": "ok"
     },
     "sebastian-raschka": {
       "added": 0,
-      "checked_at": "2026-12-29T08:57:28Z",
+      "checked_at": "2026-12-29T16:56:28Z",
       "etag": null,
       "last_modified": "Mon, 28 Dec 2026 15:15:14 GMT",
-      "last_success_at": "2026-12-29T08:57:28Z",
+      "last_success_at": "2026-12-29T16:56:28Z",
       "state": "unchanged"
     },
     "simon-willison": {
       "added": 0,
-      "checked_at": "2026-12-29T08:57:28Z",
+      "checked_at": "2026-12-29T16:56:28Z",
       "etag": null,
       "last_modified": "Mon, 21 Dec 2026 23:47:39 GMT",
-      "last_success_at": "2026-12-29T08:57:28Z",
+      "last_success_at": "2026-12-29T16:56:28Z",
       "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2026-12-29T08:57:28Z",
+      "checked_at": "2026-12-29T16:56:28Z",
       "error": "HTTPError",
       "last_success_at": "2026-12-28T18:00:00Z",
       "state": "error"
