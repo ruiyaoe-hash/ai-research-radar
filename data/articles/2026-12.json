@@ -930,6 +930,32 @@
     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
   },
   {
+    "author": "Zvi Mowshowitz",
+    "captured_at": "2026-12-30T03:10:35Z",
+    "content_type": "article",
+    "dedupe_key": "url:https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+    "evidence_type": null,
+    "feed_guid": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+    "id": "87768eb9374a41c67090a067",
+    "importance": null,
+    "platform": "website",
+    "published_at": "2026-12-29T18:56:24Z",
+    "raw_text_ref": null,
+    "research_domains": [
+      "ai-safety",
+      "risk-analysis"
+    ],
+    "sample": false,
+    "source_id": "zvi-mowshowitz",
+    "source_kind": "person",
+    "source_name": "Zvi Mowshowitz",
+    "tags": [],
+    "text_excerpt": "There will always be one day a month that is not about AI.",
+    "thread_id": null,
+    "title": "Monthly Roundup #49: December 2026",
+    "url": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026"
+  },
+  {
     "author": "Nathan Lambert",
     "captured_at": "2026-12-23T06:10:01Z",
     "content_type": "article",
