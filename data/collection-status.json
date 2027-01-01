@@ -1,48 +1,48 @@
 {
-  "last_run_at": "2027-01-01T01:59:31Z",
+  "last_run_at": "2027-01-01T09:26:44Z",
   "sources": {
     "arc-prize": {
       "added": 0,
-      "checked_at": "2027-01-01T01:59:31Z",
+      "checked_at": "2027-01-01T09:26:43Z",
       "etag": null,
       "last_modified": null,
-      "last_success_at": "2027-01-01T01:59:31Z",
+      "last_success_at": "2027-01-01T09:26:43Z",
       "state": "ok"
     },
     "epoch-ai": {
       "added": 0,
-      "checked_at": "2027-01-01T01:59:31Z",
+      "checked_at": "2027-01-01T09:26:43Z",
       "etag": "\"d445c058232697f7afd885287cc46b94\"",
       "last_modified": null,
-      "last_success_at": "2027-01-01T01:59:31Z",
+      "last_success_at": "2027-01-01T09:26:43Z",
       "state": "unchanged"
     },
     "nathan-lambert": {
       "added": 0,
-      "checked_at": "2027-01-01T01:59:31Z",
-      "etag": "W/\"8b50c-OMc3Az3S5MF71A4LO0yu7LgCyrA\"",
+      "checked_at": "2027-01-01T09:26:43Z",
+      "etag": "W/\"8b50c-Na66baAfo9xL5kOXV5z7vEfZ2hE\"",
       "last_modified": null,
-      "last_success_at": "2027-01-01T01:59:31Z",
+      "last_success_at": "2027-01-01T09:26:43Z",
       "state": "ok"
     },
     "sebastian-raschka": {
       "added": 0,
-      "checked_at": "2027-01-01T01:59:31Z",
+      "checked_at": "2027-01-01T09:26:43Z",
       "etag": null,
       "last_modified": "Thu, 31 Dec 2026 15:39:30 GMT",
-      "last_success_at": "2027-01-01T01:59:31Z",
+      "last_success_at": "2027-01-01T09:26:43Z",
       "state": "unchanged"
     },
     "simon-willison": {
-      "added": 1,
-      "checked_at": "2027-01-01T01:59:31Z",
+      "added": 0,
+      "checked_at": "2027-01-01T09:26:43Z",
       "etag": null,
       "last_modified": "Thu, 31 Dec 2026 23:33:36 GMT",
-      "last_success_at": "2027-01-01T01:59:31Z",
-      "state": "ok"
+      "last_success_at": "2027-01-01T09:26:43Z",
+      "state": "unchanged"
     },
     "zvi-mowshowitz": {
-      "checked_at": "2027-01-01T01:59:31Z",
+      "checked_at": "2027-01-01T09:26:43Z",
       "error": "HTTPError",
       "last_success_at": "2026-12-30T03:10:35Z",
       "state": "error"
